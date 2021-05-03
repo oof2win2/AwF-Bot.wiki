@@ -1,0 +1,61 @@
+## Functions
+
+<dl>
+<dt><a href="#bubbleSort">bubbleSort(arr)</a> ⇒ <code>Array</code></dt>
+<dd><p>Sorts an array with BubbleSort. Tested with strings and numbers.</p>
+</dd>
+<dt><a href="#getServerFromChannelInput">getServerFromChannelInput(channelID)</a> ⇒ <code>object</code> | <code>null</code></dt>
+<dd></dd>
+<dt><a href="#runShellCommand">runShellCommand(cmd)</a> ⇒ <code>childprocess.stdout</code> | <code>childprocess.stderr</code></dt>
+<dd><p>Run a shell command. Returns only after the command is finished. DOesn&#39;t allow for extra specifications</p>
+</dd>
+<dt><a href="#sortModifiedDate">sortModifiedDate(pathArr)</a> ⇒ <code>string</code></dt>
+<dd><p>Sort a directory&#39;s contents by date modified</p>
+</dd>
+</dl>
+
+<a name="bubbleSort"></a>
+
+## bubbleSort(arr) ⇒ <code>Array</code>
+Sorts an array with BubbleSort. Tested with strings and numbers.
+
+**Kind**: global function  
+**Returns**: <code>Array</code> - Sorted array  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| arr | <code>Array</code> | Unsorted array |
+
+<a name="getServerFromChannelInput"></a>
+
+## getServerFromChannelInput(channelID) ⇒ <code>object</code> \| <code>null</code>
+**Kind**: global function  
+**Returns**: <code>object</code> \| <code>null</code> - A server object from the servers.js file  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| channelID | <code>discord.Snowflake</code> | ID of the Discord channel that you are trying to get |
+
+<a name="runShellCommand"></a>
+
+## runShellCommand(cmd) ⇒ <code>childprocess.stdout</code> \| <code>childprocess.stderr</code>
+Run a shell command. Returns only after the command is finished. DOesn't allow for extra specifications
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| cmd | <code>string</code> | Shell command to run |
+
+<a name="sortModifiedDate"></a>
+
+## sortModifiedDate(pathArr) ⇒ <code>string</code>
+Sort a directory's contents by date modified
+
+**Kind**: global function  
+**Returns**: <code>string</code> - Array of path names, sorted by last modified  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| pathArr | <code>string</code> | Path to the directory you want to get files from and sort by modified date |
+
