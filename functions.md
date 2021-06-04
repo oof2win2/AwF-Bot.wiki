@@ -9,9 +9,11 @@
 <dt><a href="#runShellCommand">runShellCommand(cmd)</a> ⇒ <code>childprocess.stdout</code> | <code>childprocess.stderr</code></dt>
 <dd><p>Run a shell command. Returns only after the command is finished. DOesn&#39;t allow for extra specifications</p>
 </dd>
-<dt><a href="#sortModifiedDate">sortModifiedDate(pathArr)</a> ⇒ <code>string</code></dt>
+<dt><a href="#sortModifiedDate">sortModifiedDate(pathArr)</a> ⇒ <code>Array.&lt;Object&gt;</code></dt>
 <dd><p>Sort a directory&#39;s contents by date modified</p>
 </dd>
+<dt><a href="#createPagedEmbed">createPagedEmbed(fields, embedMsgOptions, message)</a></dt>
+<dd></dd>
 </dl>
 
 <a name="bubbleSort"></a>
@@ -49,13 +51,24 @@ Run a shell command. Returns only after the command is finished. DOesn't allow f
 
 <a name="sortModifiedDate"></a>
 
-## sortModifiedDate(pathArr) ⇒ <code>string</code>
+## sortModifiedDate(pathArr) ⇒ <code>Array.&lt;Object&gt;</code>
 Sort a directory's contents by date modified
 
 **Kind**: global function  
-**Returns**: <code>string</code> - Array of path names, sorted by last modified  
+**Returns**: <code>Array.&lt;Object&gt;</code> - Array of path objects, sorted by last modified. has path and mtime (modified time)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| pathArr | <code>string</code> | Path to the directory you want to get files from and sort by modified date |
+| pathArr | <code>Array.&lt;string&gt;</code> | Path to the directory you want to get files from and sort by modified date |
+
+<a name="createPagedEmbed"></a>
+
+## createPagedEmbed(fields, embedMsgOptions, message)
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| fields | <code>Array</code> | 
+| embedMsgOptions | <code>object</code> | 
+| message | <code>embedMsgOptions.author</code> | 
 
