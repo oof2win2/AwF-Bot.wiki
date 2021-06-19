@@ -12,7 +12,7 @@
 <dt><a href="#sortModifiedDate">sortModifiedDate(pathArr)</a> ⇒ <code>Array.&lt;Object&gt;</code></dt>
 <dd><p>Sort a directory&#39;s contents by date modified</p>
 </dd>
-<dt><a href="#createPagedEmbed">createPagedEmbed(fields, embedMsgOptions, message)</a></dt>
+<dt><a href="#createPagedEmbed">createPagedEmbed(fields, embedMsgOptions, options, maxPageCount)</a></dt>
 <dd></dd>
 </dl>
 
@@ -63,12 +63,13 @@ Sort a directory's contents by date modified
 
 <a name="createPagedEmbed"></a>
 
-## createPagedEmbed(fields, embedMsgOptions, message)
+## createPagedEmbed(fields, embedMsgOptions, options, maxPageCount)
 **Kind**: global function  
 
-| Param | Type |
-| --- | --- |
-| fields | <code>Array</code> | 
-| embedMsgOptions | <code>object</code> | 
-| message | <code>embedMsgOptions.author</code> | 
+| Param | Type | Description |
+| --- | --- | --- |
+| fields | <code>Array</code> |  |
+| embedMsgOptions | <code>object</code> | Standard |
+| options | <code>object</code> |  |
+| maxPageCount | <code>options.maxPageCount</code> | maximum number of things on the page |
 
