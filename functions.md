@@ -14,6 +14,15 @@
 </dd>
 <dt><a href="#createPagedEmbed">createPagedEmbed(fields, embedMsgOptions, options, maxPageCount)</a></dt>
 <dd></dd>
+<dt><a href="#checkBan">checkBan(playername)</a></dt>
+<dd><p>Check whether or not a player is on the banlist</p>
+</dd>
+<dt><a href="#addban">addban(playername, reason)</a></dt>
+<dd><p>Add a player to the banlist</p>
+</dd>
+<dt><a href="#removeban">removeban(playername)</a></dt>
+<dd><p>Remove a player from the banlist</p>
+</dd>
 </dl>
 
 <a name="bubbleSort"></a>
@@ -72,4 +81,38 @@ Sort a directory's contents by date modified
 | embedMsgOptions | <code>object</code> | Standard |
 | options | <code>object</code> |  |
 | maxPageCount | <code>options.maxPageCount</code> | maximum number of things on the page |
+
+<a name="checkBan"></a>
+
+## checkBan(playername)
+Check whether or not a player is on the banlist
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| playername | <code>String</code> | 
+
+<a name="addban"></a>
+
+## addban(playername, reason)
+Add a player to the banlist
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| playername | <code>String</code> | 
+| reason | <code>String</code> | 
+
+<a name="removeban"></a>
+
+## removeban(playername)
+Remove a player from the banlist
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| playername | <code>String</code> | 
 
